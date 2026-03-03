@@ -1,0 +1,66 @@
+{
+  "id": "2028528423736688907",
+  "text": "RT @thatsKAIZEN: Please don’t use ChatGPT https://t.co/65EBvKyDNV",
+  "full_text": "RT @thatsKAIZEN: Please don’t use ChatGPT https://t.co/65EBvKyDNV",
+  "created_at": "Mon Mar 02 17:50:39 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 2105,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "1575",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": false,
+  "is_quote_status": false,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [
+    {
+      "media_key": "2028153904035430401",
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2028153904035430401/img/k7-q3TIw4HNd_9cy.jpg",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2028153904035430401/img/k7-q3TIw4HNd_9cy.jpg",
+      "width": 1080,
+      "height": 1920,
+      "duration_ms": 359866,
+      "view_count": null,
+      "alt_text": null
+    }
+  ],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "282419632",
+      "username": "thatsKAIZEN",
+      "name": "Kaizen D. Asiedu",
+      "indices": [
+        3,
+        15
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028154368508445049",
+  "edit_tweet_ids": [
+    "2028528423736688907"
+  ],
+  "editable_until_msecs": "1772477439111",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": false,
+  "thumbnail_url": null,
+  "thumbnail_title": null,
+  "has_community_notes": null,
+  "source": null
+}

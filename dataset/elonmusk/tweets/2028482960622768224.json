@@ -1,0 +1,75 @@
+{
+  "id": "2028482960622768224",
+  "text": "RT @Artedeingenio: @elonmusk This feature is really cool. https://t.co/sRvXGYhpGB",
+  "full_text": "RT @Artedeingenio: @elonmusk This feature is really cool. https://t.co/sRvXGYhpGB",
+  "created_at": "Mon Mar 02 14:49:59 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 496,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "860",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": false,
+  "is_quote_status": false,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [
+    {
+      "media_key": "2028480499891478528",
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2028480499891478528/img/vgCc_FqN5_MeBybp.jpg",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2028480499891478528/img/vgCc_FqN5_MeBybp.jpg",
+      "width": 752,
+      "height": 416,
+      "duration_ms": 26583,
+      "view_count": null,
+      "alt_text": null
+    }
+  ],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "1702568876",
+      "username": "Artedeingenio",
+      "name": "OscarAI",
+      "indices": [
+        3,
+        17
+      ]
+    },
+    {
+      "id": "44196397",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "indices": [
+        19,
+        28
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028480585841197494",
+  "edit_tweet_ids": [
+    "2028482960622768224"
+  ],
+  "editable_until_msecs": "1772466599860",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": false,
+  "thumbnail_url": null,
+  "thumbnail_title": null,
+  "has_community_notes": null,
+  "source": null
+}

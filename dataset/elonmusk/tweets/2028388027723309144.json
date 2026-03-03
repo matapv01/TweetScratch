@@ -1,0 +1,66 @@
+{
+  "id": "2028388027723309144",
+  "text": "RT @XFreeze: You imagine, Grok Imagine does the magic 🪄 https://t.co/rahjVKziyu",
+  "full_text": "RT @XFreeze: You imagine, Grok Imagine does the magic 🪄 https://t.co/rahjVKziyu",
+  "created_at": "Mon Mar 02 08:32:46 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 845,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "448",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": false,
+  "is_quote_status": false,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [
+    {
+      "media_key": "2028384043167858688",
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2028384043167858688/img/d12Q9hDRuXNRb42w.jpg",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2028384043167858688/img/d12Q9hDRuXNRb42w.jpg",
+      "width": 1104,
+      "height": 832,
+      "duration_ms": 10041,
+      "view_count": null,
+      "alt_text": null
+    }
+  ],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "1818311005698678784",
+      "username": "XFreeze",
+      "name": "X Freeze",
+      "indices": [
+        3,
+        11
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028385062920532000",
+  "edit_tweet_ids": [
+    "2028388027723309144"
+  ],
+  "editable_until_msecs": "1772443966093",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": false,
+  "thumbnail_url": null,
+  "thumbnail_title": null,
+  "has_community_notes": null,
+  "source": null
+}

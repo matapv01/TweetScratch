@@ -1,0 +1,63 @@
+{
+  "id": "2028491674616574460",
+  "text": "RT @WR4NYGov: Grok 4.20 says the @waitbutwhy articles from 2015 about AI have held up very well. \n\n“It has held up better than nearly any o…",
+  "full_text": "RT @WR4NYGov: Grok 4.20 says the @waitbutwhy articles from 2015 about AI have held up very well. \n\n“It has held up better than nearly any o…",
+  "created_at": "Mon Mar 02 15:24:37 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 483,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "337",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": null,
+  "is_quote_status": false,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "108365454",
+      "username": "WR4NYGov",
+      "name": "Warren Redlich - Chasing Dreams 🇺🇸",
+      "indices": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "1282121312",
+      "username": "waitbutwhy",
+      "name": "Tim Urban",
+      "indices": [
+        33,
+        44
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028484181853159872",
+  "edit_tweet_ids": [
+    "2028491674616574460"
+  ],
+  "editable_until_msecs": "1772468677438",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": false,
+  "thumbnail_url": null,
+  "thumbnail_title": null,
+  "has_community_notes": null,
+  "source": null
+}

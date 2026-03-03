@@ -1,0 +1,18 @@
+{
+  "id": "1585841080431321088",
+  "created_at": "2022-10-28T03:49:11.000Z",
+  "text": "the bird is freed",
+  "full_text": "the bird is freed",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "reply_count": 123079,
+  "retweet_count": 352413,
+  "like_count": 2206484,
+  "view_count": 0,
+  "bookmark_count": 0,
+  "is_retweet": false,
+  "has_media": false,
+  "is_quote": false,
+  "lang": "en",
+  "source": "selenium_direct"
+}

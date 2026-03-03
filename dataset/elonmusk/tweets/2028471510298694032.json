@@ -1,0 +1,63 @@
+{
+  "id": "2028471510298694032",
+  "text": "RT @Starlink: Starlink Mobile is partnering with @deutschetelekom to support over 140M subscribers across 10 European countries. \n\nThe serv…",
+  "full_text": "RT @Starlink: Starlink Mobile is partnering with @deutschetelekom to support over 140M subscribers across 10 European countries. \n\nThe serv…",
+  "created_at": "Mon Mar 02 14:04:29 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 981,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "139",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": null,
+  "is_quote_status": true,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "1330170106501079041",
+      "username": "Starlink",
+      "name": "Starlink",
+      "indices": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "92224801",
+      "username": "deutschetelekom",
+      "name": "Deutsche Telekom",
+      "indices": [
+        49,
+        65
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028459012363309232",
+  "edit_tweet_ids": [
+    "2028471510298694032"
+  ],
+  "editable_until_msecs": "1772463869890",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": true,
+  "thumbnail_url": "https://pbs.twimg.com/card_img/2027341180732911616/Ct5i_nEd?format=jpg&name=orig",
+  "thumbnail_title": "Starlink",
+  "has_community_notes": null,
+  "source": null
+}

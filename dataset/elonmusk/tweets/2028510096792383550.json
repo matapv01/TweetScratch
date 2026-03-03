@@ -1,0 +1,54 @@
+{
+  "id": "2028510096792383550",
+  "text": "RT @naval: Drones are easy to make, hard to stop, and bring Mutually Assured Destruction to conventional warfare.",
+  "full_text": "RT @naval: Drones are easy to make, hard to stop, and bring Mutually Assured Destruction to conventional warfare.",
+  "created_at": "Mon Mar 02 16:37:49 +0000 2026",
+  "lang": "en",
+  "user_id": "44196397",
+  "username": "elonmusk",
+  "user_name": "Elon Musk",
+  "favorite_count": 0,
+  "retweet_count": 1421,
+  "reply_count": 0,
+  "quote_count": 0,
+  "view_count": "367",
+  "bookmark_count": 0,
+  "favorited": false,
+  "retweeted": false,
+  "bookmarked": false,
+  "possibly_sensitive": null,
+  "is_quote_status": false,
+  "is_retweet": true,
+  "conversation_id": null,
+  "in_reply_to_status_id": null,
+  "in_reply_to_user_id": null,
+  "media": [],
+  "urls": [],
+  "hashtags": [],
+  "user_mentions": [
+    {
+      "id": "745273",
+      "username": "naval",
+      "name": "Naval",
+      "indices": [
+        3,
+        9
+      ]
+    }
+  ],
+  "poll": null,
+  "place": null,
+  "quoted_status_id": null,
+  "retweeted_status_id": "2028445462651662800",
+  "edit_tweet_ids": [
+    "2028510096792383550"
+  ],
+  "editable_until_msecs": "1772473069627",
+  "edits_remaining": "5",
+  "is_edit_eligible": false,
+  "has_card": false,
+  "thumbnail_url": null,
+  "thumbnail_title": null,
+  "has_community_notes": null,
+  "source": null
+}
